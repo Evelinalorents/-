@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'Anglecia Pro Display';
+    src: url('../fonts/AngleciaProDisplay.eot');
+    src: url('../fonts/AngleciaProDisplay.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/AngleciaProDisplay.woff2') format('woff2'),
+        url('../fonts/AngleciaProDisplay.woff') format('woff'),
+        url('../fonts/AngleciaProDisplay.ttf') format('truetype'),
+        url('../fonts/AngleciaProDisplay.svg#AngleciaProDisplay') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Anglecia Pro Display Bold';
+    src: url('../fonts/AngleciaProDisplay-Bold.eot');
+    src: url('../fonts/AngleciaProDisplay-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/AngleciaProDisplay-Bold.woff2') format('woff2'),
+        url('../fonts/AngleciaProDisplay-Bold.woff') format('woff'),
+        url('../fonts/AngleciaProDisplay-Bold.ttf') format('truetype'),
+        url('../fonts/AngleciaProDisplay-Bold.svg#AngleciaProDisplay-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Anglecia Pro Display Black';
+    src: url('../fonts/AngleciaProDisplay-Black.eot');
+    src: url('../fonts/AngleciaProDisplay-Black.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/AngleciaProDisplay-Black.woff2') format('woff2'),
+        url('../fonts/AngleciaProDisplay-Black.woff') format('woff'),
+        url('../fonts/AngleciaProDisplay-Black.ttf') format('truetype'),
+        url('../fonts/AngleciaProDisplay-Black.svg#AngleciaProDisplay-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Anglecia Pro Display';
+    src: url('AngleciaProDisplay-ExtraLight.eot');
+    src: url('AngleciaProDisplay-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('AngleciaProDisplay-ExtraLight.woff2') format('woff2'),
+        url('AngleciaProDisplay-ExtraLight.woff') format('woff'),
+        url('AngleciaProDisplay-ExtraLight.ttf') format('truetype'),
+        url('AngleciaProDisplay-ExtraLight.svg#AngleciaProDisplay-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Anglecia Pro Display';
+    src: url('AngleciaProDisplay-Light.eot');
+    src: url('AngleciaProDisplay-Light.eot?#iefix') format('embedded-opentype'),
+        url('AngleciaProDisplay-Light.woff2') format('woff2'),
+        url('AngleciaProDisplay-Light.woff') format('woff'),
+        url('AngleciaProDisplay-Light.ttf') format('truetype'),
+        url('AngleciaProDisplay-Light.svg#AngleciaProDisplay-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
